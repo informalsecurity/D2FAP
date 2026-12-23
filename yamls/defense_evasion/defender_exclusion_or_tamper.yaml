@@ -1,0 +1,14 @@
+detection: Windows Defender Exclusion or Setting Changed
+source: Event Logs
+id: "5007"
+filename: "Microsoft-Windows-Windows Defender"
+tags: Defense Evasion,Defender
+category: Defense Evasion
+severity: High
+operator: any
+signatures:
+- '\Exclusions\'
+- 'DisableRealtimeMonitoring'
+- 'DisableAntiSpyware'
+- 'DisableBehaviorMonitoring'
+- 'TamperProtection'

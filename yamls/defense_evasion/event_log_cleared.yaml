@@ -1,7 +1,7 @@
 detection: Windows Event Log Cleared
 source: Event Logs
 id: "104,1102"
-filename: "System.evtx"
+filename: "System.evtx,Security.evtx"
 tags: antiforensics,evasion
 category: Defense Evasion
 operator: any

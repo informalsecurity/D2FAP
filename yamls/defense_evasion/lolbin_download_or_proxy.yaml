@@ -1,0 +1,19 @@
+detection: Living Off The Land Binary Download or Proxy Execution
+source: Event Logs
+id: "4688,1"
+filename: "Security.evtx,Microsoft-Windows-Sysmon"
+tags: Defense Evasion,Execution
+category: Execution
+severity: Medium
+operator: any
+signatures:
+- 'urlcache'
+- 'certutil -decode'
+- 'bitsadmin /transfer'
+- 'mshta http'
+- 'mshta.exe http'
+- 'mshta vbscript'
+- 'mshta javascript'
+- 'regsvr32 /s /n /u /i:'
+- 'scrobj.dll'
+- 'javascript:"\..\mshtml'

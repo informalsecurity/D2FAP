@@ -1,0 +1,17 @@
+detection: Security Tool Stop or Removal Command
+source: Event Logs
+id: "4688,1,4104"
+filename: "Security.evtx,Microsoft-Windows-Sysmon,Windows PowerShell.evtx,Microsoft-Windows-PowerShell"
+tags: Defense Evasion
+category: Defense Evasion
+severity: High
+operator: any
+signatures:
+- 'DisableRealtimeMonitoring'
+- 'DisableAntiSpyware'
+- 'Add-MpPreference -ExclusionPath'
+- 'sc stop windefend'
+- 'sc config windefend'
+- 'net stop windefend'
+- 'uninstall-windowsfeature -name windows-defender'
+- 'advfirewall set allprofiles state off'

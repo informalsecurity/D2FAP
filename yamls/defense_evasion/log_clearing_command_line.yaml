@@ -1,0 +1,15 @@
+detection: Event Log Clearing Command
+source: Event Logs
+id: "4688,1,4104"
+filename: "Security.evtx,Microsoft-Windows-Sysmon,Windows PowerShell.evtx,Microsoft-Windows-PowerShell"
+tags: Defense Evasion,AntiForensics
+category: Defense Evasion
+severity: High
+operator: any
+signatures:
+- 'wevtutil cl'
+- 'wevtutil.exe cl'
+- 'wevtutil clear-log'
+- 'wevtutil.exe" cl'
+- 'clear-eventlog'
+- 'usn deletejournal'
