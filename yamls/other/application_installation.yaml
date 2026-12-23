@@ -4,5 +4,6 @@ id: 11707
 filename: Application.evtx
 tags: Execution,App Install
 category: Execution
+severity: Low
 operator: all
 signatures:
