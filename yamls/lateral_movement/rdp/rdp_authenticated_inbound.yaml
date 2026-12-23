@@ -1,0 +1,9 @@
+detection: Remote Desktop - Inbound Authentication
+source: Event Logs
+id: "1149"
+filename: "Microsoft-Windows-TerminalServices-RemoteConnectionManager"
+tags: Lateral Movement,Initial Access,RDP
+category: Lateral Movement
+severity: Medium
+operator: any
+signatures:

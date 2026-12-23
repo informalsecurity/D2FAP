@@ -1,0 +1,11 @@
+detection: Remote Desktop - Interactive Logon
+source: Event Logs
+id: "4624"
+filename: "Security.evtx"
+tags: Lateral Movement,Initial Access,RDP
+category: Lateral Movement
+severity: Medium
+operator: any
+fields:
+  LogonType: 10
+signatures:
