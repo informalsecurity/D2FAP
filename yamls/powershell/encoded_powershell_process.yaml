@@ -1,0 +1,16 @@
+detection: Encoded or Hidden PowerShell Process
+source: Event Logs
+id: "4688,1,7045,4697"
+filename: "Security.evtx,Microsoft-Windows-Sysmon,System.evtx"
+tags: Execution,Powershell
+category: Execution
+severity: High
+operator: any
+signatures:
+- ' -enc '
+- ' -encodedcommand'
+- ' -ec '
+- '-w hidden'
+- '-windowstyle hidden'
+- 'downloadstring('
+- 'frombase64string'

@@ -4,6 +4,7 @@ id: "403,600,400,4100,4104"
 filename: "Windows PowerShell,Microsoft-Windows-PowerShell"
 tags: malware,Stager,Loader,Download
 category: Execution
+severity: Low
 operator: any
 signatures:
 - net.webclient
