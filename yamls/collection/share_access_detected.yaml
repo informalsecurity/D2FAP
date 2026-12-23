@@ -1,7 +1,7 @@
 detection: Share Access Detected
 source: Event Logs
 id: 5140
-filename: System.evtx
+filename: "Security.evtx"
 tags: Informational,Share Access
 category: Informational
 operator: all
