@@ -4,6 +4,7 @@ id: "4688,17,18"
 filename: "Security.evtx, Microsoft-Windows-Sysmon"
 tags: Execution,Cobalt Strike
 category: Execution
+severity: Medium
 operator: any
 signatures:
 - postex_

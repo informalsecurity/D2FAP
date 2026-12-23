@@ -1,8 +1,9 @@
 detection: Execution Technique - Service Terminated Unexpectedly
 source: Event Logs
 id: "7034"
-filename: "Security.Evtx"
+filename: "System.evtx"
 tags: Execution,Cobalt Strike
 category: Execution
+severity: Low
 operator: any
 signatures:
