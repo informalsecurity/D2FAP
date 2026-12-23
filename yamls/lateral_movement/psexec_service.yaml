@@ -1,0 +1,16 @@
+detection: Remote Execution Service Installed (PsExec style)
+source: Event Logs
+id: "4697,7045"
+filename: "System.evtx,Security.evtx"
+tags: Lateral Movement,PsExec
+category: Lateral Movement
+severity: High
+operator: any
+signatures:
+- 'psexesvc'
+- 'paexec'
+- 'remcomsvc'
+- 'csexecsvc'
+- 'winexesvc'
+- '\\127.0.0.1\ADMIN$'
+- '\\127.0.0.1\C$'

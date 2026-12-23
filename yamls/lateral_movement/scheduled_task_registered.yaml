@@ -1,0 +1,9 @@
+detection: Scheduled Task Registered
+source: Event Logs
+id: "106,140"
+filename: "Microsoft-Windows-TaskScheduler"
+tags: Informational,Scheduled Task
+category: Informational
+severity: Info
+operator: any
+signatures:

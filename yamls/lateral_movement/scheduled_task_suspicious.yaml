@@ -1,0 +1,22 @@
+detection: Suspicious Scheduled Task Created
+source: Event Logs
+id: "4698,4702"
+filename: "Security.evtx"
+tags: Persistence,Scheduled Task
+category: Persistence
+severity: High
+operator: any
+signatures:
+- 'powershell'
+- 'cmd.exe'
+- 'cmd /c'
+- 'mshta'
+- 'rundll32'
+- 'regsvr32'
+- 'wscript'
+- 'cscript'
+- '\Users\Public'
+- '\ProgramData\'
+- '\Temp\'
+- 'certutil'
+- 'bitsadmin'

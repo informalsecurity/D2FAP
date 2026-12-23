@@ -1,0 +1,12 @@
+detection: Impacket Style Remote Command
+source: Event Logs
+id: "4688,1"
+filename: "Security.evtx,Microsoft-Windows-Sysmon"
+tags: Lateral Movement,Impacket
+category: Lateral Movement
+severity: High
+operator: any
+signatures:
+- '\\127.0.0.1\ADMIN$\__'
+- '1> \\127.0.0.1\'
+- '\\127.0.0.1\C$\__output'

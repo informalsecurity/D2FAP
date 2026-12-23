@@ -1,0 +1,11 @@
+detection: Administrative Share Accessed
+source: Event Logs
+id: "5140,5145"
+filename: "Security.evtx"
+tags: Lateral Movement,Share Access
+category: Lateral Movement
+severity: Low
+operator: any
+signatures:
+- '\ADMIN$'
+- '\C$'
