@@ -1,0 +1,30 @@
+detection: Exfiltration Domains Detected in Browser History
+source: BrowserHistory
+filename: BrowserHistory
+tags: Exfiltration
+category: Exfiltration
+severity: Medium
+operator: any
+signatures:
+- mega.nz
+- mega.io
+- mega.co.nz
+- file.io
+- transfer.sh
+- temp.sh
+- gofile.io
+- anonfiles.com
+- bayfiles.com
+- sendspace.com
+- mediafire.com
+- pcloud.com
+- wetransfer.com
+- ufile.io
+- dropmefiles.com
+- privatlab.com
+- qaz.im
+- easyupload.io
+- filebin.net
+- catbox.moe
+- pixeldrain.com
+- send.exploit.in

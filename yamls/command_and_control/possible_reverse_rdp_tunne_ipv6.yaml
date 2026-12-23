@@ -1,4 +1,4 @@
-detection: RDP Termsvcs Loopback Detection 127.0.0.1 - Possible Reverse Tunnel
+detection: RDP Termsvcs Loopback Detection ::1 - Possible Reverse Tunnel
 source: Event Logs
 id: "5156"
 filename: "Security.evtx"
