@@ -1,0 +1,15 @@
+detection: Possible Kerberoasting - RC4 Service Ticket
+source: Event Logs
+id: "4769"
+filename: "Security.evtx"
+tags: Credential Theft,Kerberos
+category: Credential Theft
+severity: Medium
+operator: any
+fields:
+  TicketEncryptionType: 0x17
+  Status: 0x0
+signatures:
+exclude:
+- '$'
+- 'krbtgt'

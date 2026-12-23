@@ -1,0 +1,10 @@
+detection: WDigest Plaintext Credentials Enabled
+source: Event Logs
+id: "4688,1,13,4104"
+filename: "Security.evtx,Microsoft-Windows-Sysmon,Windows PowerShell.evtx,Microsoft-Windows-PowerShell"
+tags: Credential Theft
+category: Credential Theft
+severity: High
+operator: any
+signatures:
+- 'UseLogonCredential'

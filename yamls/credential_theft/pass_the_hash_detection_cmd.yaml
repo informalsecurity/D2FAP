@@ -8,5 +8,5 @@ operator: all
 signatures:
 - cmd
 - echo
-- >
+- ">"
 - pipe

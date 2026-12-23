@@ -1,0 +1,21 @@
+detection: Credential Database Dump Command
+source: Event Logs
+id: "4688,1,4104"
+filename: "Security.evtx,Microsoft-Windows-Sysmon,Windows PowerShell.evtx,Microsoft-Windows-PowerShell"
+tags: Credential Theft
+category: Credential Theft
+severity: Critical
+operator: any
+signatures:
+- 'ntdsutil'
+- 'ntds.dit'
+- 'reg save hklm\sam'
+- 'reg save hklm\security'
+- 'reg save hklm\system'
+- 'reg.exe save hklm'
+- 'save hklm\sam'
+- 'comsvcs.dll,MiniDump'
+- 'comsvcs.dll, MiniDump'
+- 'comsvcs.dll MiniDump'
+- '-ma lsass'
+- 'lsass.dmp'
