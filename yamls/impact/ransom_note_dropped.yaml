@@ -1,1 +1,23 @@
-
+detection: Possible Ransom Note Dropped
+source: File System
+filename: "MFT"
+tags: Ransomware,Impact
+category: Impact
+severity: Critical
+operator: any
+signatures:
+- 'how_to_decrypt'
+- 'how to decrypt'
+- 'how_to_recover'
+- 'how_to_restore'
+- 'decrypt_instruction'
+- 'decrypt-files'
+- 'restore-my-files'
+- 'recover-files'
+- 'restore_files'
+- '_readme.txt'
+- 'readme_for_decrypt'
+- 'akira_readme'
+- 'help_decrypt'
+- 'ransom_note'
+- 'unlock_my_files'

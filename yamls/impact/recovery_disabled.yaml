@@ -1,0 +1,13 @@
+detection: Boot Recovery Disabled
+source: Event Logs
+id: "4688,1,4104"
+filename: "Security.evtx,Microsoft-Windows-Sysmon,Windows PowerShell.evtx,Microsoft-Windows-PowerShell"
+tags: Ransomware,Impact
+category: Impact
+severity: Critical
+operator: any
+signatures:
+- 'recoveryenabled no'
+- 'bootstatuspolicy ignoreallfailures'
+- 'safeboot network'
+- 'safeboot minimal'

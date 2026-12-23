@@ -1,0 +1,16 @@
+detection: Shadow Copies or Backups Deleted
+source: Event Logs
+id: "4688,1,400,600,4104"
+filename: "Security.evtx,Microsoft-Windows-Sysmon,Windows PowerShell.evtx,Microsoft-Windows-PowerShell"
+tags: Ransomware,Impact
+category: Impact
+severity: Critical
+operator: any
+signatures:
+- 'delete shadows'
+- 'shadowcopy delete'
+- 'resize shadowstorage'
+- 'delete catalog'
+- 'delete systemstatebackup'
+- 'Win32_ShadowCopy).Delete'
+- 'Win32_Shadowcopy | ForEach'
