@@ -1,0 +1,18 @@
+detection: Member Added to Privileged Group
+source: Event Logs
+id: "4728,4732,4756"
+filename: "Security.evtx"
+tags: Persistence,Privilege Escalation
+category: Privilege Escalation
+severity: High
+operator: any
+signatures:
+- 'Administrators'
+- 'Domain Admins'
+- 'Enterprise Admins'
+- 'Schema Admins'
+- 'Backup Operators'
+- 'Account Operators'
+- 'Remote Desktop Users'
+- 'S-1-5-32-544'
+- 'S-1-5-32-555'

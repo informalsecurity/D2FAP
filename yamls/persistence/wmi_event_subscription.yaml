@@ -1,0 +1,11 @@
+detection: WMI Event Subscription Created
+source: Event Logs
+id: "5861,19,20,21"
+filename: "Microsoft-Windows-WMI-Activity,Microsoft-Windows-Sysmon"
+tags: Persistence,WMI
+category: Persistence
+severity: High
+operator: any
+signatures:
+exclude:
+- 'SCM Event Log Consumer'

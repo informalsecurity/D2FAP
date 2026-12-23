@@ -1,0 +1,22 @@
+detection: Suspicious Service Installed
+source: Event Logs
+id: "4697,7045"
+filename: "System.evtx,Security.evtx"
+tags: Persistence,Services
+category: Persistence
+severity: High
+operator: any
+signatures:
+- 'powershell'
+- 'cmd.exe'
+- 'cmd /c'
+- '%COMSPEC%'
+- '\Users\'
+- '\ProgramData\'
+- '\Temp\'
+- '\PerfLogs\'
+- 'mshta'
+- 'rundll32'
+- '-enc '
+exclude:
+- '\ProgramData\Microsoft\Windows Defender\'

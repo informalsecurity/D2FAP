@@ -1,0 +1,9 @@
+detection: User Account Created or Enabled
+source: Event Logs
+id: "4720,4722"
+filename: "Security.evtx"
+tags: Persistence
+category: Persistence
+severity: Medium
+operator: any
+signatures:
